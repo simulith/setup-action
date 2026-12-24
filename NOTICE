@@ -1,0 +1,42 @@
+Simulith
+Copyright 2026 Mauricio Cadavid
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+"Simulith" and the Simulith logo are trademarks of Mauricio Cadavid.
+The Apache License does not grant permission to use them; see TRADEMARKS.md.
+
+Simulith is an independent project. It is not affiliated with, endorsed by,
+or sponsored by Amazon Web Services, Inc. or its affiliates. "AWS" and the
+names of AWS services are trademarks of Amazon.com, Inc. or its affiliates.
+
+------------------------------------------------------------------------------
+Third-party material included in this repository
+------------------------------------------------------------------------------
+
+AWS API models (Smithy JSON AST)
+  Location: runtime/internal/contracts/models/
+  Source:   https://github.com/aws/api-models-aws
+            (pinned commit recorded in runtime/internal/contracts/MODELS.md)
+  License:  Apache License, Version 2.0
+  Notice:   Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+------------------------------------------------------------------------------
+Third-party software linked into binaries and container images
+------------------------------------------------------------------------------
+
+Release binaries and container images built from this repository link or
+bundle third-party packages that are not stored in this repository. Their
+licenses are listed in THIRD_PARTY_LICENSES.md. Apache-2.0 packages that ship
+a NOTICE file include:
+
+AWS SDK for Go v2 (github.com/aws/aws-sdk-go-v2)
+  AWS SDK for Go
+  Copyright 2015 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  Copyright 2014-2015 Stripe, Inc.
+
+Smithy Go (github.com/aws/smithy-go)
+  Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+AWS SDK for JavaScript v3 (@aws-sdk/*, @smithy/*, @aws-crypto/*)
+  Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
